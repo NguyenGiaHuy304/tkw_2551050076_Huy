@@ -1,0 +1,132 @@
+/* ============================================================================
+   ABOUT.CSS — Trang giới thiệu (about.html)
+   ============================================================================ */
+
+/* ---- Intro card: avatar + tên + vai trò, giống hero-card ở trang chủ ---- */
+.about-intro {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 2.5rem;
+  align-items: center;
+}
+
+.about-intro-card {
+  background-color: var(--bg-card);
+  padding: 2rem 1.5rem;
+  border-radius: 20px;
+  text-align: center;
+  border: 1px solid var(--border-color);
+}
+
+.about-intro-card .avatar-placeholder img {
+  width: 130px;
+  height: 130px;
+}
+
+.about-intro-card h2 {
+  font-family: var(--font-mono);
+  margin-top: 0.5rem;
+}
+
+.about-socials {
+  display: flex;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-top: 1.25rem;
+}
+
+.about-socials a {
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--border-color);
+  border-radius: 50%;
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.about-socials a:hover {
+  border-color: var(--brand-accent);
+  color: var(--brand-accent);
+}
+
+/* ---- Timeline (kinh nghiệm & học tập) ---- */
+.timeline {
+  border-left: 2px solid var(--brand-accent);
+  padding-left: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+}
+
+.timeline-item {
+  position: relative;
+}
+
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  left: -2.35rem;
+  top: 0.4rem;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: var(--brand-accent);
+  box-shadow: 0 0 0 4px rgba(0, 229, 163, 0.15);
+}
+
+.timeline-item h3 {
+  font-size: 1.05rem;
+}
+
+.timeline-item .text-muted-xs {
+  font-family: var(--font-mono);
+}
+
+/* ---- Value / strength cards ---- */
+.value-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+}
+
+.value-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  padding: 1.5rem;
+  transition: var(--transition);
+}
+
+.value-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--brand-accent);
+}
+
+.value-card .value-icon {
+  font-size: 1.6rem;
+  margin-bottom: 0.75rem;
+}
+
+.value-card h3 {
+  font-size: 1rem;
+  margin-bottom: 0.4rem;
+}
+
+/* ---- CV download button row ---- */
+.about-cta {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-top: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .about-intro {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+}

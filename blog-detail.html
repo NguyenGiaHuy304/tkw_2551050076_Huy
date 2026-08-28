@@ -3,8 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Tối Ưu Hóa Giao Diện Đa Trang Với Vite MPA - Blog</title>
+  <title>Blog - HuyDev Portfolio</title>
   <link rel="stylesheet" href="../src/css/style.css">
+  <link rel="stylesheet" href="../src/css/blog.css">
+  <link rel="stylesheet" href="../src/css/blog-detail.css">
 </head>
 <body>
 
@@ -24,27 +26,77 @@
     <button id="theme-toggle" class="btn-theme">☀️ Light</button>
   </header>
 
-  <main class="container">
-    <section class="section reveal" style="max-width: 800px; margin: 0 auto;">
-      <a href="./blog.html" class="link-arrow">&larr; Quay lại danh sách bài viết</a>
-      <h1 class="margin-top-2">Tối Ưu Hóa Giao Diện Đa Trang Với Vite MPA</h1>
-      <div class="text-muted-xs margin-top-1">Tác giả: HuyDev | Ngày đăng: 15/04/2026</div>
+  <main class="blog-container">
 
-      <div class="margin-top-3" style="line-height: 1.8; color: var(--text-main);">
-        <p>Vite là một trong những công cụ đóng gói (build tool) hiện đại hàng đầu dành cho lập trình viên Web. Không chỉ phục vụ cho các ứng dụng Single Page (SPA) như React hay Vue, Vite còn hỗ trợ cấu hình Multi-Page Application (MPA) vô cùng đơn giản và mạnh mẽ.</p>
-        
-        <h3 class="margin-top-2">Cấu Hình Multi-Page Đơn Giản Trong vite.config.js</h3>
-        <p class="margin-top-1 text-muted-sm">Bằng cách khai báo thuộc tính <code>build.rollupOptions.input</code>, bạn có thể dễ dàng liên kết tất cả các trang HTML trong dự án vào quy trình build tự động của Vite.</p>
+    <!-- ============ BÀI VIẾT CHI TIẾT ============ -->
+    <!-- data-post-id: JS đọc ?id= từ URL, fetch posts.json rồi đổ nội dung vào đây -->
+    <article class="blog-detail" data-post-id="">
 
-        <p class="margin-top-2 text-muted-sm">Hy vọng kiến thức này sẽ giúp ích cho bạn trong việc tổ chức và quản lý dự án Web hoàn chỉnh!</p>
+      <!-- Khối "Không tìm thấy bài viết" — ẩn sẵn, JS sẽ hiện khi không có ?id= hoặc id không khớp -->
+      <div class="blog-detail__not-found" hidden>
+        <p>Không tìm thấy bài viết bạn đang tìm.</p>
+        <a href="./blog.html" class="link-arrow">&larr; Quay lại danh sách bài viết</a>
+      </div>
+
+      <!-- Nội dung bài viết — hiện mặc định, để trống chờ JS đổ; JS sẽ ẩn khối này nếu not-found -->
+      <div class="blog-detail__body">
+
+        <h1 class="blog-detail__title"></h1>
+
+        <!-- Meta bar trên -->
+        <div class="blog-detail__remark">
+          <hr class="blog-detail__remark-line">
+          <div class="blog-detail__remark-info">
+            <div class="blog-detail__remark-text"></div>
+          </div>
+          <hr class="blog-detail__remark-line">
+        </div>
+
+        <!-- Ảnh hero -->
+        <div class="blog-detail__image">
+          <img src="" alt="">
+        </div>
+
+        <!-- Nội dung bài — JS đổ post.content (HTML string) bằng innerHTML -->
+        <div class="blog-detail__content"></div>
+
+        <!-- Tag pill — JS đổ post.label -->
+        <div class="blog-detail__label"></div>
+
+        <!-- Meta bar dưới -->
+        <div class="blog-detail__remark">
+          <hr class="blog-detail__remark-line">
+          <div class="blog-detail__remark-info">
+            <div class="blog-detail__remark-text"></div>
+          </div>
+          <hr class="blog-detail__remark-line">
+        </div>
+
+        <!-- Subscribe -->
+        <div class="blog-subscribe-wrap">
+          <button class="btn-subscribe">Subscribe My Blogs</button>
+        </div>
+
+      </div>
+    </article>
+
+    <!-- ============ YOU MIGHT ALSO LIKE ============ -->
+    <!-- JS lọc bài cùng topic (loại trừ bài đang xem), tối đa 3 bài; ẩn cả khối này nếu not-found -->
+    <section class="blog-module-title">
+      <div class="blog-module-title__content">
+        <h2 class="blog-module-title__heading" style="font-size:40px; line-height:1.2;">You Might Also Like</h2>
       </div>
     </section>
+
+    <section class="related-list">
+    </section>
+
   </main>
 
   <footer class="site-footer text-center">
     <p class="footer-copy">© 2026 Bản quyền thuộc về Huy. All rights reserved.</p>
   </footer>
 
-  <script type="module" src="../src/main.js"></script>
+  <script type="module" src="../src/js/main.js"></script>
 </body>
 </html>

@@ -1,0 +1,317 @@
+/* ============================================================================
+   CONTACT.CSS — Trang liên hệ (contact.html)
+   ============================================================================ */
+
+.contact-page {
+  width: 100%;
+  max-width: 1920px;
+  min-height: 650px;
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+/* ----------------------------------------------------------------------
+   1. MODULE TITLE "Contact" 
+   ---------------------------------------------------------------------- */
+.contact-module-title {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 16px;
+  min-height: 0;
+  padding: 32px 0 0;
+  position: relative;
+  text-align: center;
+}
+
+.contact-scroll {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.contact-scroll__mouse {
+  width: 16px;
+  height: 24px;
+  border: 2px solid var(--brand-1);
+  border-radius: 10px;
+  position: relative;
+}
+
+.contact-scroll__mouse span {
+  position: absolute;
+  top: 4px;
+  left: 50%;
+  width: 2px;
+  height: 5px;
+  border-radius: 2px;
+  background: var(--brand-1);
+  transform: translateX(-50%);
+}
+
+.contact-scroll__line {
+  width: 0;
+  height: 80px;
+  border-left: 1px dashed var(--text-main);
+  opacity: 0.75;
+}
+
+.contact-scroll__arrow {
+  width: 7px;
+  height: 7px;
+  border-right: 1px solid var(--text-main);
+  border-bottom: 1px solid var(--text-main);
+  transform: rotate(45deg) translate(-3px, -3px);
+}
+
+/* ----------------------------------------------------------------------
+   2. SHEET — khối form ("Send Me A Message" + các field)
+   ---------------------------------------------------------------------- */
+.contact-sheet {
+  width: 100%;
+  margin-top: 64px;
+}
+
+.contact-sheet__content {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 64px;
+}
+
+.contact-sheet__title {
+  color: var(--brand-1);
+  font-family: var(--font-heading);
+  font-size: 32px;
+  line-height: 42px;
+  font-weight: 500;
+}
+
+.contact-form {
+  width: min(1120px, calc(100% - 48px));
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 64px;
+}
+
+.contact-form__identity {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 496px));
+  justify-content: center;
+  column-gap: 128px; 
+}
+
+/* ----------------------------------------------------------------------
+   3. FIELD (Name / Email / Message)
+   ---------------------------------------------------------------------- */
+.contact-field {
+  width: 100%;
+  height: 68px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.contact-field label {
+  width: 100%;
+  height: 18px;
+  color: var(--brand-1);
+  font-family: var(--font-mono);
+  font-size: 16px;
+  line-height: 18px;
+  font-weight: 400;
+}
+
+.contact-form__identity .contact-field:last-child label {
+  width: auto;
+}
+
+.contact-field__input {
+  width: 100%;
+  height: 26px;
+  display: flex;
+  align-items: flex-start;
+  padding: 0;
+  border-bottom: 1px solid var(--brand-2);
+}
+
+.contact-field__input input {
+  width: 100%;
+  height: 25px;
+  padding: 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: var(--text-main);
+  font-family: var(--font-mono);
+  font-size: 16px;
+  line-height: 18px;
+}
+
+.contact-field__input input::placeholder {
+  color: var(--text-main);
+  opacity: 1;
+}
+
+.contact-field--message {
+  height: auto;
+}
+
+/* ----------------------------------------------------------------------
+   4. VALIDATE INLINE 
+   ---------------------------------------------------------------------- */
+.contact-field.has-error .contact-field__input {
+  border-bottom-color: #ff6b6b;
+}
+
+.contact-field.has-error label {
+  color: #ff6b6b;
+}
+
+.field-error {
+  display: block;
+  min-height: 16px;
+  margin-top: 4px;
+  color: #ff6b6b;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  line-height: 16px;
+}
+
+.contact-form__success {
+  width: 100%;
+  padding: 12px 16px;
+  border-radius: 8px;
+  background: rgba(18, 247, 214, 0.12);
+  border: 1px solid var(--brand-1);
+  color: var(--brand-1);
+  font-family: var(--font-mono);
+  font-size: 14px;
+  text-align: center;
+}
+
+.contact-form__success[hidden] {
+  display: none;
+}
+
+/* ----------------------------------------------------------------------
+   5. NÚT SUBMIT
+   ---------------------------------------------------------------------- */
+.contact-submit {
+  width: 234px;
+  height: 56px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  padding: 16px 32px;
+  border: 0;
+  border-radius: 32px;
+  background: var(--brand-1);
+  color: var(--bg-1);
+  font-family: var(--font-mono);
+  font-size: 20px;
+  line-height: 24px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.contact-submit:hover {
+  background: var(--brand-2);
+  transform: translateY(-2px);
+}
+
+.contact-submit:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.contact-submit__icon {
+  width: 18px;
+  height: 18px;
+  flex: 0 0 18px;
+}
+
+/* ============================================================================
+   RESPONSIVE — LAPTOP (breakpoint Figma 1280)
+   ============================================================================ */
+@media (max-width: 1280px) {
+  .contact-page {
+    padding: 0 128px;
+  }
+}
+
+/* ============================================================================
+   RESPONSIVE — TABLET (breakpoint Figma 768)
+   ============================================================================ */
+@media (max-width: 768px) {
+  .contact-page {
+    padding: 32px 24px;
+  }
+
+  .contact-module-title {
+    padding-top: 0; 
+    gap: 64px; 
+  }
+
+  .contact-sheet__content {
+    gap: 64px; 
+  }
+
+  .contact-form {
+    width: calc(100% - 128px); 
+    gap: 64px; 
+  }
+
+  .contact-form__identity {
+    grid-template-columns: repeat(2, 1fr); 
+    column-gap: 64px; 
+  }
+}
+
+/* ============================================================================
+   RESPONSIVE — PHONE (breakpoint Figma 390)
+   ============================================================================ */
+@media (max-width: 390px) {
+  .contact-page {
+    padding: 64px 24px 32px; 
+  }
+
+  .contact-module-title {
+    padding-top: 0;
+    gap: 16px; 
+  }
+
+  .contact-sheet {
+    margin-top: 80px;
+  }
+
+  .contact-sheet__content {
+    gap: 64px; 
+  }
+
+  .contact-sheet__title {
+    font-size: 24px; 
+    line-height: 32px;
+  }
+
+  .contact-form {
+    gap: 64px; 
+  }
+
+  .contact-form__identity {
+    grid-template-columns: repeat(2, 1fr); 
+    column-gap: 24px; 
+  }
+
+  .contact-submit {
+    width: 234px; 
+  }
+}

@@ -1,0 +1,86 @@
+[
+  {
+    "id": "bai-1",
+    "title": "What does it take to become a web developer?",
+    "excerpt": "Web development, also known as website development, encompasses a variety of tasks and processes involved in creating and maintaining websites...",
+    "image": "../assets/images/post-1.jpg",
+    "label": "Web Developer",
+    "topic": "web-dev",
+    "author": "Sinan",
+    "date": "10.Oct 2023",
+    "duration": "1 Min",
+    "content": "<p>Web development, also known as website development, encompasses a variety of tasks and processes involved in creating websites for the internet...</p><h3>Frontend Development:</h3><p>Frontend development focuses on the user-facing aspects of a website...</p>"
+  },
+  {
+    "id": "bai-2",
+    "title": "What does it take to become a frontend dev?",
+    "excerpt": "Web development, also known as website development, encompasses a variety of tasks and processes involved in creating and maintaining websites...",
+    "image": "../assets/images/post-2.JPG",
+    "label": "Frontend",
+    "topic": "frontend",
+    "author": "Sinan",
+    "date": "12.Oct 2023",
+    "duration": "2 Min",
+    "content": "<p>Nội dung bài 2...</p>"
+  },
+  {
+    "id": "bai-3",
+    "title": "What does it take to become a AI dev?",
+    "excerpt": "Web development, also known as website development, encompasses a variety of tasks and processes involved in creating and maintaining websites...",
+    "image": "../assets/images/post-3.JPG",
+    "label": "AI",
+    "topic": "ai",
+    "author": "Sinan",
+    "date": "15.Oct 2023",
+    "duration": "3 Min",
+    "content": "<p>Nội dung bài 3...</p>"
+  },
+  {
+    "id": "bai-4",
+    "title": "What does it take to become a web developer?",
+    "excerpt": "Web development, also known as website development, encompasses a variety of tasks and processes involved in creating and maintaining websites...",
+    "image": "../assets/images/post-4.JPG",
+    "label": "Web Developer",
+    "topic": "web-dev",
+    "author": "Sinan",
+    "date": "18.Oct 2023",
+    "duration": "4 Min",
+    "content": "<p>Nội dung bài 4...</p>"
+  },
+  {
+    "id": "bai-5",
+    "title": "What does it take to become a Frontend developer Pro ?",
+    "excerpt": "Web development, also known as website development, encompasses a variety of tasks and processes involved in creating and maintaining websites...",
+    "image": "../assets/images/post-5.JPG",
+    "label": "Frontend",
+    "topic": "frontend",
+    "author": "Sinan",
+    "date": "20.Oct 2023",
+    "duration": "5 Min",
+    "content": "<p>Nội dung bài 5...</p>"
+  },
+  {
+    "id": "bai-6",
+    "title": "Understanding CSS Grid Layout",
+    "excerpt": "CSS Grid is a powerful layout system available in CSS...",
+    "image": "../assets/images/post-1.jpg",
+    "label": "Frontend",
+    "topic": "frontend",
+    "author": "Sinan",
+    "date": "22.Oct 2023",
+    "duration": "3 Min",
+    "content": "<p>Nội dung bài 6...</p>"
+  },
+  {
+    "id": "bai-7",
+    "title": "Introduction to Machine Learning",
+    "excerpt": "Machine learning is transforming how we build software...",
+    "image": "../assets/images/post-2.JPG",
+    "label": "AI",
+    "topic": "ai",
+    "author": "Sinan",
+    "date": "25.Oct 2023",
+    "duration": "6 Min",
+    "content": "<p>Nội dung bài 7...</p>"
+  }
+]

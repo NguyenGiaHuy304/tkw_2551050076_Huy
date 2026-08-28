@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Giới thiệu - HuyDev Portfolio</title>
   <link rel="stylesheet" href="../src/css/style.css">
+  <link rel="stylesheet" href="../src/css/about.css">
 </head>
 <body>
 
@@ -25,35 +26,103 @@
   </header>
 
   <main class="container">
-    <section class="section reveal">
-      <span class="badge-pill">About Me</span>
-      <h1 class="margin-top-1">Về Tôi & Hành Trình Lập Trình</h1>
-      <p class="description margin-top-1">
-        Tôi là một Frontend Developer đam mê tạo ra các giao diện người dùng mượt mà, trực quan và tối ưu hiệu năng. Vốn kiến thức của tôi tập trung vào HTML5, CSS3, JavaScript và React.js, cùng với sự chủ động cập nhật các công nghệ lập trình hiện đại.
-      </p>
 
-      <div class="margin-top-3">
-        <h2>Kinh Nghiệm & Học Tập</h2>
-        <div class="margin-top-2" style="border-left: 2px solid var(--brand-accent); padding-left: 1.5rem;">
-          <div style="margin-bottom: 1.5rem;">
-            <h3>Sinh viên Công nghệ Thông tin</h3>
-            <span class="text-muted-xs">Trường Đại học Mở TP.HCM</span>
-            <p class="margin-top-1 text-muted-sm">Tập trung nghiên cứu Cấu trúc dữ liệu & Giải thuật, Kiến trúc máy tính, Hệ điều hành và Phát triển phần mềm Web.</p>
-          </div>
-          <div>
-            <h3>Frontend Developer / Freelance</h3>
-            <span class="text-muted-xs">2024 - Hiện tại</span>
-            <p class="margin-top-1 text-muted-sm">Xây dựng các giao diện web phản hồi (responsive UI), tối ưu hóa trải nghiệm người dùng và tích hợp API RESTful cho các ứng dụng web thực tế.</p>
-          </div>
+    <!-- Intro: avatar + tên + giới thiệu ngắn -->
+    <section class="section about-intro reveal">
+      <div class="about-intro-card">
+        <div class="avatar-placeholder">
+          <img src="https://via.placeholder.com/130" alt="Avatar Nguyễn Gia Huy">
+        </div>
+        <h2>Nguyễn Gia Huy</h2>
+        <p class="text-muted-sm margin-top-1">Frontend / Web Developer</p>
+        <div class="about-socials">
+          <a href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub">GH</a>
+          <a href="https://linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn">IN</a>
+          <a href="./contact.html" aria-label="Email">@</a>
+        </div>
+      </div>
+
+      <div>
+        <span class="badge-pill">About Me</span>
+        <h1 class="margin-top-1">Về Tôi & Hành Trình Lập Trình</h1>
+        <p class="description margin-top-1">
+          Tôi là Nguyễn Gia Huy, một Frontend Developer đam mê tạo ra các giao diện người dùng mượt mà, trực quan
+          và tối ưu hiệu năng. Tôi thích biến những ý tưởng thiết kế thành sản phẩm web thực tế, chỉn chu từ chi
+          tiết nhỏ nhất, đồng thời không ngừng học hỏi các công nghệ frontend hiện đại để nâng cao chất lượng
+          sản phẩm mình làm ra.
+        </p>
+        <div class="about-cta">
+          <a href="./projects.html" class="btn btn-primary">Xem Dự Án</a>
+          <a href="./contact.html" class="btn btn-outline">Liên Hệ Với Tôi</a>
         </div>
       </div>
     </section>
+
+    <!-- Kinh nghiệm & học tập -->
+    <section class="section reveal">
+      <h2>Kinh Nghiệm & Học Tập</h2>
+      <div class="margin-top-2 timeline">
+        <div class="timeline-item">
+          <h3>Sinh viên Công nghệ Thông tin</h3>
+          <span class="text-muted-xs">Trường Đại học Mở TP.HCM</span>
+          <p class="margin-top-1 text-muted-sm">
+            Tập trung nghiên cứu Cấu trúc dữ liệu & Giải thuật, Kiến trúc máy tính, Hệ điều hành và Phát triển
+            phần mềm Web. Song song đó, tự học thêm các công nghệ frontend hiện đại ngoài chương trình.
+          </p>
+        </div>
+        <div class="timeline-item">
+          <h3>Thành viên nhóm phát triển — Đồ án Web Portfolio</h3>
+          <span class="text-muted-xs">2026</span>
+          <p class="margin-top-1 text-muted-sm">
+            Cùng nhóm 3 thành viên xây dựng website hồ sơ năng lực lập trình viên bằng HTML5, CSS3 thuần và
+            JavaScript ES6+ (không dùng framework), quản lý build bằng Vite. Phụ trách hoàn thiện giao diện các
+            trang cá nhân, tối ưu responsive và trải nghiệm dark/light mode.
+          </p>
+        </div>
+        <div class="timeline-item">
+          <h3>Frontend Developer / Freelance</h3>
+          <span class="text-muted-xs">2024 - Hiện tại</span>
+          <p class="margin-top-1 text-muted-sm">
+            Xây dựng các giao diện web phản hồi (responsive UI), tối ưu hóa trải nghiệm người dùng và tích hợp
+            API RESTful cho các ứng dụng web thực tế.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Điểm mạnh / giá trị làm việc -->
+    <section class="section reveal">
+      <h2>Điểm Mạnh Của Tôi</h2>
+      <div class="margin-top-2 value-grid">
+        <div class="value-card">
+          <div class="value-icon">🎯</div>
+          <h3>Chi tiết & Chỉn chu</h3>
+          <p class="text-muted-sm">Chú trọng từng pixel, luôn kiểm tra kỹ giao diện trên nhiều thiết bị trước khi bàn giao.</p>
+        </div>
+        <div class="value-card">
+          <div class="value-icon">⚡</div>
+          <h3>Tối ưu hiệu năng</h3>
+          <p class="text-muted-sm">Ưu tiên viết code gọn, tải trang nhanh và trải nghiệm mượt mà cho người dùng.</p>
+        </div>
+        <div class="value-card">
+          <div class="value-icon">🤝</div>
+          <h3>Làm việc nhóm</h3>
+          <p class="text-muted-sm">Quen với quy trình làm việc nhóm qua Git, biết chia module rõ ràng để tránh xung đột code.</p>
+        </div>
+        <div class="value-card">
+          <div class="value-icon">📚</div>
+          <h3>Ham học hỏi</h3>
+          <p class="text-muted-sm">Chủ động cập nhật công nghệ mới, sẵn sàng thử nghiệm và tối ưu lại giải pháp cũ.</p>
+        </div>
+      </div>
+    </section>
+
   </main>
 
   <footer class="site-footer text-center">
     <p class="footer-copy">© 2026 Bản quyền thuộc về Huy. All rights reserved.</p>
   </footer>
 
-  <script type="module" src="../src/main.js"></script>
+  <script type="module" src="../src/js/main.js"></script>
 </body>
 </html>

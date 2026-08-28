@@ -1,0 +1,351 @@
+/* ============================================================================
+   BLOG.CSS — Trang danh sách bài viết (blog.html)
+   ============================================================================ */
+
+/* ----------------------------------------------------------------------
+   1. KHUNG TRANG (.blog-container)
+   ---------------------------------------------------------------------- */
+.blog-container {
+  max-width: 1920px;
+  margin: 0 auto;
+  padding: 128px;
+}
+
+/* ----------------------------------------------------------------------
+   2. MODULE TITLE — dùng chung Blog + Contact ("Blogs" / "Contact")
+   ---------------------------------------------------------------------- */
+.blog-module-title {
+  display: flex;
+  flex-direction: column; 
+  align-items: center;
+  gap: 16px; 
+  position: relative;
+  text-align: center;
+}
+
+.blog-module-title__content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.blog-module-title__heading {
+  font-size: 64px;
+  line-height: 72px;
+  color: var(--brand-1);
+  border-bottom: 2px solid var(--brand-1);
+  display: inline-block;
+  padding-bottom: 8px;
+}
+
+.blog-module-title__para {
+  font-size: 16px;
+  line-height: 20px;
+  color: var(--text-main);
+  font-family: var(--font-mono); 
+}
+
+.blog-module-title__scroll {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.scroll-icon {
+  width: 16px;
+  height: 24px;
+  border: 2px solid var(--brand-1);
+  border-radius: 10px;
+  position: relative;
+  display: block;
+}
+
+.scroll-icon__dot {
+  position: absolute;
+  top: 4px;
+  left: 50%;
+  width: 2px;
+  height: 5px;
+  border-radius: 2px;
+  background: var(--brand-1);
+  transform: translateX(-50%);
+}
+
+.scroll-icon__line {
+  width: 0;
+  height: 80px;
+  border-left: 1px dashed var(--text-main);
+  opacity: 0.75;
+}
+
+.scroll-icon__arrow {
+  /* Y CHANG .contact-scroll__arrow: mũi tên chevron ở cuối đường kẻ */
+  width: 7px;
+  height: 7px;
+  border-right: 1px solid var(--text-main);
+  border-bottom: 1px solid var(--text-main);
+  transform: rotate(45deg) translate(-3px, -3px);
+}
+
+/* ----------------------------------------------------------------------
+   3. NÚT "SUBSCRIBE MY BLOGS" — dùng chung Blog List + Blog Detail
+   ---------------------------------------------------------------------- */
+.blog-subscribe-wrap {
+  display: flex;
+  justify-content: center;
+  margin-top: 64px;
+}
+
+.btn-subscribe {
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+  background: var(--bg-1);
+  border: 2px solid var(--brand-1);
+  color: var(--white);
+  font-family: var(--font-heading);
+  font-size: 20px;
+  line-height: 24px;
+  padding: 16px 32px;
+  border-radius: 32px;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.btn-subscribe:hover {
+  background: var(--brand-1);
+  color: var(--bg-1);
+}
+
+/* ----------------------------------------------------------------------
+   4. FILTER + PHÂN TRANG 
+   ---------------------------------------------------------------------- */
+.blog-filter {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 48px;
+  flex-wrap: wrap;
+}
+
+.filter-btn {
+  background: transparent;
+  border: 1px solid var(--text-main);
+  color: var(--text-main);
+  padding: 8px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 14px;
+  font-family: var(--font-mono);
+}
+
+.filter-btn.active {
+  background: var(--brand-1);
+  border-color: var(--brand-1);
+  color: var(--bg-1);
+}
+
+.blog-pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  margin-top: 48px;
+  flex-wrap: wrap;
+}
+
+.pagination-info {
+  color: var(--text-main);
+  font-family: var(--font-mono);
+  font-size: 14px;
+}
+
+.pagination-btn {
+  background: transparent;
+  border: 1px solid var(--text-main);
+  color: var(--text-main);
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-family: var(--font-mono);
+}
+
+.pagination-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.blog-empty {
+  text-align: center;
+  color: var(--text-main);
+  padding: 48px 0;
+}
+
+/* ----------------------------------------------------------------------
+   5. DANH SÁCH BÀI VIẾT (.blog-list / .blog-card)
+   ---------------------------------------------------------------------- */
+.blog-list {
+  display: flex;
+  flex-direction: column;
+  gap: 64px;
+  margin-top: 64px;
+}
+
+.blog-card {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 14px 0;
+  border-top: 1px solid var(--text-main);
+  border-bottom: 1px solid var(--text-main);
+}
+
+.blog-card__image img {
+  width: 240px;
+  height: 240px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.blog-card__body {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1;
+  min-width: 0;
+}
+
+.blog-card__title a {
+  font-size: 32px;
+  line-height: 36px;
+  color: var(--brand-1);
+}
+
+.blog-card__excerpt {
+  font-size: 16px;
+  line-height: 18px;
+  color: var(--text-main);
+}
+
+.blog-card__readmore {
+  font-size: 16px;
+  line-height: 18px;
+  color: var(--brand-1);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.blog-card__info {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.blog-card__label {
+  background-color: var(--grey);
+  color: var(--white);
+  font-size: 14px;
+  line-height: 16px;
+  padding: 4px 8px;
+  border-radius: 16px;
+  display: inline-block;
+}
+
+.blog-card__meta {
+  display: inline-flex;
+  gap: 8px;
+  font-size: 14px;
+  line-height: 16px;
+  color: var(--text-main);
+  font-weight: 500; 
+}
+
+.blog-card__meta strong {
+  font-weight: 400;
+}
+
+/* ============================================================================
+   RESPONSIVE — LAPTOP (breakpoint Figma 1280)
+   ============================================================================ */
+@media (max-width: 1280px) {
+  .blog-container {
+    padding: 128px;
+  }
+
+  .blog-card {
+    gap: 64px;
+  }
+
+  .blog-card__body {
+    gap: 24px;
+  }
+
+  .blog-card__readmore {
+    gap: 4px;
+  }
+}
+
+/* ============================================================================
+   RESPONSIVE — TABLET (breakpoint Figma 768)
+   ============================================================================ */
+@media (max-width: 768px) {
+  .blog-container {
+    padding: 64px;
+  }
+
+  .blog-card {
+    gap: 32px;
+  }
+
+  .blog-card__image img {
+    width: 120px;
+    height: 120px;
+  }
+
+  .blog-card__body {
+    gap: 24px;
+  }
+
+  .blog-card__info {
+    gap: 8px;
+  }
+}
+
+/* ============================================================================
+   RESPONSIVE — PHONE (breakpoint Figma 390)
+   ============================================================================ */
+@media (max-width: 390px) {
+  .blog-container {
+    padding: 64px 24px;
+  }
+
+  .blog-subscribe-wrap {
+    margin-top: 32px;
+  }
+
+  .blog-card {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 32px;
+  }
+
+  .blog-card__image img {
+    width: 120px;
+    height: 120px;
+    margin: 0 auto;
+  }
+
+  .blog-card__body {
+    gap: 24px;
+  }
+
+  .blog-card__info {
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+}

@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UI Test | Portfolio Design System</title>
+
+    <!-- Link CSS chính của project -->
+    <link rel="stylesheet" href="./src/css/style.css">
+
+    <!-- CSS riêng chỉ để trình bày trang test -->
+    <style>
+        .test-wrapper {
+            padding: 48px 0;
+        }
+
+        .test-block {
+            margin-bottom: 64px;
+        }
+
+        .test-block h2 {
+            margin-bottom: 24px;
+            color: var(--color-brand-1);
+        }
+
+        .color-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+            gap: 24px;
+        }
+
+        .color-item {
+            background-color: var(--color-bg-2);
+            border: 1px solid var(--color-grey);
+            border-radius: var(--radius-md);
+            padding: 16px;
+        }
+
+        .color-box {
+            width: 100%;
+            height: 100px;
+            border-radius: var(--radius-md);
+            border: 1px solid var(--color-grey);
+            margin-bottom: 12px;
+        }
+
+        .test-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+            align-items: center;
+        }
+
+        .test-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 24px;
+        }
+
+        .test-section-preview {
+            border: 1px dashed var(--color-brand-1);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+        }
+    </style>
+</head>
+
+<body>
+    <main class="test-wrapper">
+        <div class="container">
+
+            <!-- ================= HEADER ================= -->
+            <section class="test-block">
+                <h1 class="text-h1-u">
+                    UI Test Page
+                </h1>
+                <p class="text-para-m">
+                    Trang này dùng để kiểm tra design tokens, typography, button, tag, card và layout component từ Figma.
+                </p>
+            </section>
+
+            <!-- ================= COLORS ================= -->
+            <section class="test-block">
+                <h2 class="text-h2-u">1. Color Tokens</h2>
+
+                <div class="color-grid">
+                    <div class="color-item">
+                        <div class="color-box" style="background-color: var(--color-bg-1);"></div>
+                        <p class="text-para-m">BG 1</p>
+                        <p class="text-code-m text-muted">--color-bg-1</p>
+                    </div>
+
+                    <div class="color-item">
+                        <div class="color-box" style="background-color: var(--color-bg-2);"></div>
+                        <p class="text-para-m">BG 2</p>
+                        <p class="text-code-m text-muted">--color-bg-2</p>
+                    </div>
+
+                    <div class="color-item">
+                        <div class="color-box" style="background-color: var(--color-brand-1);"></div>
+                        <p class="text-para-m">Brand 1</p>
+                        <p class="text-code-m text-muted">--color-brand-1</p>
+                    </div>
+
+                    <div class="color-item">
+                        <div class="color-box" style="background-color: var(--color-brand-2);"></div>
+                        <p class="text-para-m">Brand 2</p>
+                        <p class="text-code-m text-muted">--color-brand-2</p>
+                    </div>
+
+                    <div class="color-item">
+                        <div class="color-box" style="background-color: var(--color-grey);"></div>
+                        <p class="text-para-m">Grey</p>
+                        <p class="text-code-m text-muted">--color-grey</p>
+                    </div>
+
+                    <div class="color-item">
+                        <div class="color-box" style="background-color: var(--color-white);"></div>
+                        <p class="text-para-m">White</p>
+                        <p class="text-code-m text-muted">--color-white</p>
+                    </div>
+
+                    <div class="color-item">
+                        <div class="color-box" style="background-color: var(--color-html);"></div>
+                        <p class="text-para-m">HTML</p>
+                        <p class="text-code-m text-muted">--color-html</p>
+                    </div>
+
+                    <div class="color-item">
+                        <div class="color-box" style="background-color: var(--color-css);"></div>
+                        <p class="text-para-m">CSS</p>
+                        <p class="text-code-m text-muted">--color-css</p>
+                    </div>
+
+                    <div class="color-item">
+                        <div class="color-box" style="background-color: var(--color-js);"></div>
+                        <p class="text-para-m">JavaScript</p>
+                        <p class="text-code-m text-muted">--color-js</p>
+                    </div>
+
+                    <div class="color-item">
+                        <div class="color-box" style="background-color: var(--color-react);"></div>
+                        <p class="text-para-m">React</p>
+                        <p class="text-code-m text-muted">--color-react</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ================= TYPOGRAPHY ================= -->
+            <section class="test-block">
+                <h2 class="text-h2-u">2. Typography</h2>
+
+                <div class="card">
+                    <h1 class="text-h1-u">H1 Ubuntu — Developer Portfolio</h1>
+                    <h2 class="text-h2-u">H2 Ubuntu — About Me</h2>
+                    <p class="text-button-u">Button Ubuntu — Contact Me</p>
+                    <p class="text-para-u">
+                        Para Ubuntu — This is a paragraph using Ubuntu font from the Figma typography system.
+                    </p>
+
+                    <hr style="border: 1px solid var(--color-grey); margin: 24px 0;">
+
+                    <p class="text-logo-m">&lt;/Minh&gt;</p>
+                    <p class="text-menu-m">Menu Mono — Home About Skills Projects</p>
+                    <p class="text-para-m">
+                        Para Mono — I build responsive and accessible web interfaces.
+                    </p>
+                    <p class="text-code-m">
+                        Code Mono — const portfolio = "Web Developer";
+                    </p>
+                </div>
+            </section>
+
+            <!-- ================= BUTTONS ================= -->
+            <section class="test-block">
+                <h2 class="text-h2-u">3. Buttons</h2>
+
+                <div class="test-row">
+                    <a href="#" class="btn btn-primary">Primary Button</a>
+                    <a href="#" class="btn btn-outline">Outline Button</a>
+                </div>
+            </section>
+
+            <!-- ================= TAGS ================= -->
+            <section class="test-block">
+                <h2 class="text-h2-u">4. Technology Tags</h2>
+
+                <div class="test-row">
+                    <span class="tag tag-html">HTML</span>
+                    <span class="tag tag-css">CSS</span>
+                    <span class="tag tag-js">JavaScript</span>
+                    <span class="tag tag-react">React</span>
+                </div>
+            </section>
+
+            <!-- ================= CARDS ================= -->
+            <section class="test-block">
+                <h2 class="text-h2-u">5. Cards</h2>
+
+                <div class="test-grid">
+                    <article class="card">
+                        <h3 class="card-title">Portfolio Website</h3>
+                        <p class="card-text">
+                            A responsive personal portfolio website built with HTML, CSS and JavaScript.
+                        </p>
+                    </article>
+
+                    <article class="card">
+                        <h3 class="card-title">Travel Booking UI</h3>
+                        <p class="card-text">
+                            A landing page concept for a travel booking platform with responsive layout.
+                        </p>
+                    </article>
+
+                    <article class="card">
+                        <h3 class="card-title">Contact Form</h3>
+                        <p class="card-text">
+                            A form component with validation for name, email, subject and message.
+                        </p>
+                    </article>
+                </div>
+            </section>
+
+            <!-- ================= SECTION TEST ================= -->
+            <section class="test-block">
+                <h2 class="text-h2-u">6. Section Layout</h2>
+
+                <div class="test-section-preview">
+                    <section class="section section-dark">
+                        <div class="container">
+                            <h2 class="section-title text-h2-u">Section Dark</h2>
+                            <p class="text-para-m">
+                                This section uses <span style="color: var(--color-brand-1);">section-dark</span>,
+                                container, section-title and Figma color tokens.
+                            </p>
+                        </div>
+                    </section>
+                </div>
+            </section>
+
+            <!-- ================= SAMPLE HERO ================= -->
+            <section class="test-block">
+                <h2 class="text-h2-u">7. Mini Hero Preview</h2>
+
+                <section class="section">
+                    <div class="container">
+                        <h1 class="text-h1-u">
+                            Hi, I am <span style="color: var(--color-brand-1);">Minh</span>
+                        </h1>
+
+                        <p class="text-para-m">
+                            A web developer learning to build responsive, accessible and modern portfolio websites.
+                        </p>
+
+                        <div class="test-row" style="margin-top: 24px;">
+                            <a href="./pages/projects.html" class="btn btn-primary">View Projects</a>
+                            <a href="./pages/contact.html" class="btn btn-outline">Contact Me</a>
+                        </div>
+                    </div>
+                </section>
+            </section>
+
+        </div>
+    </main>
+</body>
+</html>

@@ -1,3 +1,8 @@
+import './blog-list.js';
+import './blog-detail.js';
+import './contact.js';
+
+
 document.addEventListener('DOMContentLoaded', () => {
   document.body.classList.add('js-enabled');
 
@@ -53,7 +58,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // 3. SCROLL REVEAL ANIMATION
   const revealElements = document.querySelectorAll('.reveal');
-  
+
   const revealOnScroll = () => {
     const windowHeight = window.innerHeight;
     revealElements.forEach((el) => {
